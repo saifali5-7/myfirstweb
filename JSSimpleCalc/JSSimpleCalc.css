@@ -1,0 +1,38 @@
+.calc-btn {
+    margin: 5px;
+}
+
+.normal-calc-btn {
+    width: 50px;
+}
+
+.four-col-calc {
+    width: 230px;
+}
+
+.calc_answer {
+    height: 40px;
+    border-width: 1px;
+    border-color: black;
+    text-align: right;
+    padding-right: 5px;
+    width: 214px;
+    padding: 10px;
+}
+
+.calc_answer input {
+    border-style: none;
+    text-align: right;
+}
+
+.calc_operator {
+    height: 40px;
+    border-width: 1px;
+    border-color: black;
+    text-align: center;
+    width: 25px;
+}
+
+body {
+    caret-color: transparent; 
+}
